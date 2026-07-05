@@ -22,6 +22,11 @@ body {
   background-color: #0b0c10;
 }
 
+/* High contrast and legibility text-shadow for changing backgrounds */
+h1, h2, h3, h4, p, span, label, button, a {
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.9), 0 1px 3px rgba(0, 0, 0, 0.7);
+}
+
 /* Lenis smooth scrolling config */
 html.lenis,
 html.lenis body {
@@ -46,8 +51,9 @@ html.lenis body {
 
 /* Custom glassmorphism utilities */
 .glass-panel {
-  background: rgba(11, 12, 16, 0.45);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(11, 12, 16, 0.55);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
 }
