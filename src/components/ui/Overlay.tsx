@@ -148,7 +148,7 @@ export default function Overlay() {
   ];
 
   return (
-    <div className="relative w-full min-h-screen text-white select-none">
+    <div className="relative z-10 w-full min-h-screen text-white select-none">
       {/* 1. NAVIGATION HEADER */}
       <header className="fixed top-0 left-0 w-full z-50 flex items-center justify-between px-8 py-6 md:px-16 pointer-events-auto">
         <button 

@@ -99,7 +99,7 @@ interface SceneProps {
 
 export default function Scene({ scrollProgress }: SceneProps) {
   return (
-    <div className="fixed inset-0 -z-10 w-full h-full select-none outline-none">
+    <div className="fixed inset-0 z-0 w-full h-full select-none outline-none">
       <Canvas
         shadows
         camera={{ fov: 45, near: 0.1, far: 200, position: [0, 4, 12] }}

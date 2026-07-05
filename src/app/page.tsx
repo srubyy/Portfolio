@@ -1,8 +1,14 @@
 "use client";
+import dynamic from "next/dynamic";
 import { ReactLenis } from "@studio-freight/react-lenis";
-import Scene from "@/components/canvas/Scene";
 import Overlay from "@/components/ui/Overlay";
 import { useScrollProgress } from "@/hooks/useScrollProgress";
+
+// Dynamically import the 3D Canvas Scene to prevent SSR errors and hydration mismatches
+const Scene = dynamic(() => import("@/components/canvas/Scene"), {
+  ssr: false,
+  loading: () => <div className="fixed inset-0 bg-[#0b0c10]" />, // Placeholder background while loading
+});
 
 function MainApp() {
   const scrollProgress = useScrollProgress();
